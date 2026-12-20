@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZOYAS FRAGRANCE | Luxury Perfumes & Fragrance Gifts</title>
+
+  <meta
+    name="description"
+    content="Discover ZOYAS FRAGRANCE, a refined collection of luxury perfumes for men, women and unisex wear, alongside elegant fragrance gifts."
+  >
+
+  <meta name="theme-color" content="#f5f1e9">
+
+  <!-- HERO IMAGE PRELOAD -->
+  <link
+  rel="preload"
+  as="image"
+  href="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&amp;fit=crop&amp;w=1600&amp;q=75"
+  fetchpriority="high"
+>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <div class="announcement">COMPLIMENTARY DELIVERY ON ORDERS OVER £100</div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Zoyas Fragrance home">ZOYAS<span>FRAGRANCE</span></a>
+
+    <button
+  class="menu-toggle"
+  id="menuToggle"
+  aria-label="Open menu"
+  aria-expanded="false"
+  aria-controls="mainNav"
+>
+  ☰
+</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#gifts">Gifts</a>
+
+      <div class="nav-dropdown">
+        <a href="#collections">Collections <span>⌄</span></a>
+        <div class="dropdown-menu">
+          <a href="#shop" data-filter-link="Men">For Him</a>
+          <a href="#shop" data-filter-link="Women">For Her</a>
+          <a href="#shop" data-filter-link="Unisex">Unisex</a>
+        </div>
+      </div>
+
+      <a href="#story">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="wishlist-header-btn" id="wishlistToggle" aria-label="Open wishlist">
+  ♡ <span id="wishlistCount">0</span>
+</button>
+
+      <select id="currencySelect" class="currency-select" aria-label="Select currency">
+        <option value="GBP">UK · £ GBP</option>
+        <option value="EUR">EU · € EUR</option>
+        <option value="USD">USA · $ USD</option>
+      </select>
+
+      <button
+  class="bag-button"
+  id="cartToggle"
+  type="button"
+  aria-label="Open shopping bag"
+>
+  BAG 👜 <span id="cartCount" aria-hidden="true">0</span>
+</button>
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+      <input id="searchInput" type="search" placeholder="Search fragrances..." aria-label="Search fragrances">
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF LUXURY FRAGRANCE</p>
+        <h1>A SCENT THAT<br><em>STAYS WITH YOU.</em></h1>
+
+        <p class="hero-copy">
+          Discover an unforgettable expression of elegance, crafted for those who leave an impression.
+        </p>
+
+        <a class="button button-gold" href="#shop">DISCOVER THE COLLECTION</a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 / TIMELESS ELEGANCE</span>
+        <span>ZOYAS FRAGRANCE · EST. 2026</span>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <p class="eyebrow">A WORLD OF REFINED SCENTS</p>
+
+      <h2>Luxury is not simply seen.<br><em>It is remembered.</em></h2>
+
+      <p>
+        At ZOYAS FRAGRANCE, every scent tells a story. Explore thoughtfully selected fragrances that bring character, confidence and distinction to every moment.
+      </p>
+
+      <a class="text-link" href="#collections">EXPLORE OUR WORLD <span>↗</span></a>
+    </section>
+
+    <section class="collections section-pad" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR SIGNATURE</p>
+          <h2>Explore Collections</h2>
+        </div>
+
+        <a class="text-link" href="#shop">VIEW ALL <span>↗</span></a>
+      </div>
+
+      <div class="collection-grid">
+
+        <a class="collection-card men-card" href="#shop" data-filter-link="Men">
+          <span>01</span>
+          <div>
+            <small>CONFIDENCE & CHARACTER</small>
+            <h3>For Him</h3>
+            <b>EXPLORE ↗</b>
+          </div>
+        </a>
+
+        <a class="collection-card women-card" href="#shop" data-filter-link="Women">
+          <span>02</span>
+          <div>
+            <small>GRACE & ALLURE</small>
+            <h3>For Her</h3>
+            <b>EXPLORE ↗</b>
+          </div>
+        </a>
+
+        <a class="collection-card unisex-card" href="#shop" data-filter-link="Unisex">
+          <span>03</span>
+          <div>
+            <small>BEYOND BOUNDARIES</small>
+            <h3>Unisex</h3>
+            <b>EXPLORE ↗</b>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+
+
+    <section class="shop section-pad" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CURATED FOR YOU</p>
+          <h2>Signature Fragrances</h2>
+        </div>
+
+        <p class="muted">Find the scent that feels like you.</p>
+      </div>
+
+      <div class="shop-controls">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Men">For Him</button>
+          <button class="filter-btn" data-filter="Women">For Her</button>
+          <button class="filter-btn" data-filter="Unisex">Unisex</button>
+        </div>
+
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="quote-banner">
+      <p class="eyebrow">THE ZOYAS SIGNATURE</p>
+      <h2>“Elegance is an<br><em>invisible signature.”</em></h2>
+      <span>DISCOVER YOURS</span>
+    </section>
+
+
+<!-- ==================================
+     ZOYAS FRAGRANCE - GIFTS SHOP
+================================== -->
+
+<section class="gifts-shop section-pad" id="gifts">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">THE ART OF GIVING</p>
+            <h2>Luxury Gifts</h2>
+        </div>
+
+        <p class="muted">
+            Beautiful fragrances. Thoughtfully selected gifts.
+        </p>
+    </div>
+
+    <div class="product-grid" id="giftProductGrid">
+    </div>
+
+</section>
+
+
+    <section class="promise section-pad">
+
+      <div>
+        <span class="promise-icon">✧</span>
+        <h3>Thoughtful Selection</h3>
+        <p>Explore a considered collection of distinctive fragrances.</p>
+      </div>
+
+      <div>
+        <span class="promise-icon">◇</span>
+        <h3>Elegant Gifting</h3>
+        <p>Make every occasion memorable with a refined gift.</p>
+      </div>
+
+      <div>
+        <span class="promise-icon">♧</span>
+        <h3>Customer Care</h3>
+        <p>We are here to help you find your signature scent.</p>
+      </div>
+
+    </section>
+
+    <section class="newsletter section-pad">
+      <p class="eyebrow">A NOTE FROM ZOYAS</p>
+
+      <h2>Enter a world of <em>exclusivity.</em></h2>
+
+      <p>Sign up for fragrance stories, collection launches and special updates.</p>
+
+      <form id="newsletterForm" class="newsletter-form">
+
+        <label for="newsletterEmail" class="sr-only">
+  Your email address
+</label>
+
+<input
+  type="email"
+  id="newsletterEmail"
+  name="email"
+  placeholder="Your email address"
+  autocomplete="email"
+  required
+>
+
+        <button class="button button-gold" type="submit">SUBSCRIBE</button>
+      </form>
+
+      <small id="newsletterMessage" aria-live="polite"></small>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main">
+
+      <div>
+        <a class="brand footer-brand" href="#home">ZOYAS<span>FRAGRANCE</span></a>
+        <p>The art of scent. The essence of you.</p>
+      </div>
+      <div>
+        <h4>EXPLORE</h4>
+        <a href="#shop">Shop All</a>
+        <a href="#collections">Collections</a>
+        <a href="#story">Our Story</a>
+      </div>
+
+      <div>
+        <h4>ASSISTANCE</h4>
+        <a href="mailto:hello@zoyasfragrance.com">Contact Us</a>
+        <a href="#">Delivery Information</a>
+        <a href="#">Returns Policy</a>
+      </div>
+
+      <div>
+        <h4>FOLLOW OUR WORLD</h4>
+        <p>Instagram · Facebook · Pinterest</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 ZOYAS FRAGRANCE. ALL RIGHTS RESERVED.</span>
+      <span>PRIVACY · TERMS</span>
+    </div>
+  </footer>
+
+  <!-- WISHLIST DRAWER -->
+<aside
+  class="wishlist-drawer"
+  id="wishlistDrawer"
+  role="dialog"
+  aria-modal="true"
+  aria-label="My wishlist"
+  tabindex="-1"
+>
+
+  <div class="drawer-head">
+    <h2>My Wishlist ♡</h2>
+    <button id="wishlistClose" class="close-button" aria-label="Close wishlist">×</button>
+  </div>
+
+  <div id="wishlistItems" class="wishlist-items">
+    <p class="empty-cart">Your wishlist is currently empty.</p>
+  </div>
+
+</aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside
+  class="cart-drawer"
+  id="cartDrawer"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Shopping bag"
+  tabindex="-1"
+>
+
+    <div class="drawer-head">
+      <h2>Your Bag</h2>
+      <button id="cartClose" class="close-button" aria-label="Close bag">×</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+      <p class="empty-cart">Your shopping bag is currently empty.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">£0.00</strong>
+      </div>
+
+      <p class="cart-note">Shipping and taxes are calculated at checkout.</p>
+
+      <button id="checkoutButton" class="button button-gold full-button">
+        CONTINUE TO CHECKOUT
+      </button>
+
+      <small class="demo-note">Demo storefront: checkout is not connected to real payments.</small>
+    </div>
+
+  </aside>
+
+  <div
+  class="modal"
+  id="productModal"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Product details"
+  tabindex="-1"
+>
+    <button class="close-button modal-close" id="modalClose" aria-label="Close">×</button>
+    <div id="modalContent"></div>
+  </div>
+
+
+
+<!-- ==================================
+     ZOYAS FRAGRANCE — CHECKOUT
+================================== -->
+
+<section
+  class="checkout-modal"
+  id="checkoutModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="checkoutTitle"
+  tabindex="-1"
+>
+  <div class="checkout-box">
+
+    <div class="checkout-header">
+      <div>
+        <p class="eyebrow">ZOYAS FRAGRANCE</p>
+        <h2 id="checkoutTitle">Secure Checkout</h2>
+      </div>
+      <button type="button" class="close-button" id="checkoutClose" aria-label="Close checkout">×</button>
+    </div>
+
+    <form id="checkoutForm">
+
+      <div class="checkout-layout">
+
+        <div class="checkout-details">
+
+          <h3>01. Contact Information</h3>
+
+          <label for="customerName">Full Name</label>
+          <input type="text" id="customerName" name="customerName" placeholder="Your full name" autocomplete="name" required>
+
+          <label for="customerEmail">Email Address</label>
+          <input type="email" id="customerEmail" name="customerEmail" placeholder="Your email address" autocomplete="email" required>
+
+          <label for="customerPhone">Phone Number</label>
+          <input 
+  type="tel"
+  id="customerPhone"
+  name="customerPhone"
+  placeholder="Your phone number"
+  autocomplete="tel"
+  minlength="7"
+  maxlength="20"
+  pattern="\+?[0-9\s()\x2D]{7,20}"
+  title="Enter a valid phone number"
+  required>
+
+
+          <h3>02. Delivery Address</h3>
+
+          <label for="customerAddress">Street Address</label>
+          <input type="text" id="customerAddress" name="customerAddress" placeholder="House number and street" autocomplete="street-address" required>
+
+          <div class="checkout-form-grid">
+            <div>
+              <label for="customerCity">City</label>
+              <input type="text" id="customerCity" name="customerCity" placeholder="City" autocomplete="address-level2" required>
+            </div>
+
+            <div>
+              <label for="customerPostcode">Postcode</label>
+              <input type="text" id="customerPostcode" name="customerPostcode" placeholder="Postcode" autocomplete="postal-code" required>
+            </div>
+          </div>
+
+          
+<label for="customerCountry">Country</label>
+
+<select id="customerCountry" name="customerCountry" required>
+  <option value="">Select country</option>
+  <option value="United Kingdom">United Kingdom</option>
+  <option value="United States">United States</option>
+  <option value="Pakistan">Pakistan</option>
+  <option value="Other">Other</option>
+</select>
+
+
+<input
+  type="text"
+  id="customCountry"
+  name="customCountry"
+  placeholder="Enter your country"
+  autocomplete="country-name"
+  aria-label="Enter your country"
+  hidden
+>
+
+
+          <h3>03. Delivery Method</h3>
+
+          <label class="checkout-choice">
+            <input type="radio" name="deliveryMethod" value="standard" checked>
+            <span>
+              <strong>Standard Delivery</strong>
+              <small>Free over £100 · Otherwise £4.95</small>
+            </span>
+          </label>
+
+          <label class="checkout-choice">
+            <input type="radio" name="deliveryMethod" value="express">
+            <span>
+              <strong>Express Delivery</strong>
+              <small>Demo rate: £9.95</small>
+            </span>
+          </label>
+
+          <h3>04. Payment Method</h3>
+
+          
+<label class="checkout-choice">
+  <input type="radio" name="paymentMethod" value="card" checked>
+  <span>
+    <strong>Credit / Debit Card</strong>
+    <small>Visa · Mastercard</small>
+  </span>
+</label>
+
+<label class="checkout-choice">
+  <input type="radio" name="paymentMethod" value="bank">
+  <span>
+    <strong>Bank Transfer</strong>
+    <small>Available payment instructions will appear here</small>
+  </span>
+</label>
+
+<p class="checkout-security-note">
+  Payment must be completed and verified before your order is confirmed.
+</p>
+
+
+          <p class="checkout-security-note">
+            Your details are used only for this checkout demonstration.
+            No card information is collected and no payment is processed.
+          </p>
+
+        </div>
+
+        <aside class="checkout-summary">
+
+          <h3>Your Order</h3>
+
+          <div id="checkoutItems" class="checkout-items"></div>
+
+          <div class="checkout-total-row">
+            <span>Subtotal</span>
+            <strong id="checkoutSubtotal">£0.00</strong>
+          </div>
+
+          <div class="checkout-total-row">
+            <span>Delivery</span>
+            <strong id="checkoutShipping">£0.00</strong>
+          </div>
+
+          <div class="checkout-grand-total">
+            <span>Total</span>
+            <strong id="checkoutTotal">£0.00</strong>
+          </div>
+
+          <button type="submit" class="button button-gold full-button" id="placeOrderButton">
+            PAY NOW
+          </button>
+
+          <p class="checkout-demo-note">
+            Demo checkout — no real order or payment will be made.
+          </p>
+
+        </aside>
+
+      </div>
+
+    </form>
+
+    <div class="checkout-confirmation" id="checkoutConfirmation" hidden>
+      <div class="confirmation-icon">✓</div>
+      <p class="eyebrow">THANK YOU</p>
+      <h2>Your Demo Order Is Confirmed</h2>
+      <p id="confirmationMessage"></p>
+      <strong id="confirmationReference"></strong>
+      <p class="confirmation-note">
+        This is only a frontend demonstration. No real order has been submitted and no payment has been taken.
+      </p>
+      <button type="button" class="button button-gold" id="checkoutDone">CONTINUE SHOPPING</button>
+    </div>
+
+  </div>
+</section>
+
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
